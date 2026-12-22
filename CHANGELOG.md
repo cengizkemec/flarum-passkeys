@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.0] - 2026-12-22
+
+- Added Flarum 2.1 support and bumped `flarum/core` to `^2.1.0`.
+- Added the `php` `^8.3` requirement explicitly to `composer.json`.
+- Updated the frontend build toolchain (`flarum-webpack-config` 3.1, `webpack-cli` 7).
+- Synchronized the composer and npm package versions with the release tag.
+
 ## [1.1.2] - 2026-11-01
 
 - Documentation and metadata updates for Flarum Discuss / Extiverse approval.

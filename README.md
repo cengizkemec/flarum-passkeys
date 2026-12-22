@@ -1,6 +1,6 @@
 # Passkeys for Flarum
 
-Passkey (WebAuthn/FIDO2) authentication for Flarum 2.0. Users can register passkeys from their account settings and sign in without a username or password.
+Passkey (WebAuthn/FIDO2) authentication for Flarum 2.1. Users can register passkeys from their account settings and sign in without a username or password.
 
 Biometric data never leaves the user's device. The server only receives and stores public keys, credential IDs and signature counters.
 
@@ -19,7 +19,7 @@ Biometric data never leaves the user's device. The server only receives and stor
 
 ## Requirements
 
-- Flarum 2.0+
+- Flarum 2.1+
 - PHP 8.3+
 - HTTPS in production (`localhost` is accepted by browsers for development)
 - `web-auth/webauthn-lib` `^5.3` (the range also allows a future 5.4 release)
@@ -29,7 +29,7 @@ Biometric data never leaves the user's device. The server only receives and stor
 The package is available on [Packagist](https://packagist.org/packages/cengizkemec/passkeys):
 
 ```bash
-composer require cengizkemec/passkeys:^1.1.2
+composer require cengizkemec/passkeys:^1.2
 ```
 
 Then enable **Passkeys** in the Flarum admin panel.

@@ -1,6 +1,6 @@
 {
   "name": "cengizkemec/passkeys",
-  "description": "Passkey (WebAuthn/FIDO2) authentication for Flarum 2.0",
+  "description": "Passkey (WebAuthn/FIDO2) authentication for Flarum 2.1",
   "type": "flarum-extension",
   "keywords": ["flarum", "extension", "webauthn", "passkey", "fido2"],
   "license": "MIT",
@@ -16,7 +16,8 @@
     }
   ],
   "require": {
-    "flarum/core": "^2.0.0",
+    "php": "^8.3",
+    "flarum/core": "^2.1.0",
     "web-auth/webauthn-lib": "^5.3"
   },
   "autoload": {
@@ -38,5 +39,5 @@
       "discuss": ""
     }
   },
-  "version": "1.1.2"
+  "version": "1.2.0"
 }
