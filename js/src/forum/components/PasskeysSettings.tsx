@@ -90,7 +90,7 @@ export default class PasskeysSettings extends Component {
   }
 
   async deleteCredential(id: number): Promise<void> {
-    if (!window.confirm(extractText(app.translator.trans('cengizkemec-passkeys.forum.settings.delete_confirm')))) return;
+    if (!(await app.confirm({ message: app.translator.trans('cengizkemec-passkeys.forum.settings.delete_confirm'), danger: true }))) return;
 
     this.loading = true;
 

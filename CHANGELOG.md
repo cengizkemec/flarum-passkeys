@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.2.1] - 2026-12-22
+
+- Replaced the remaining browser `window.confirm()` credential deletion prompt with Flarum 2.1's `app.confirm()` dialog.
+- Rebuilt the committed frontend assets.
+
 ## [1.2.0] - 2026-12-22
 
 - Added Flarum 2.1 support and bumped `flarum/core` to `^2.1.0`.
